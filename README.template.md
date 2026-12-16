@@ -11,6 +11,7 @@ CLAUDE.md      # Claude に渡す研究の文脈とルール
 ROADMAP.md     # やること
 calendar.md    # 締切と予定
 decisions/     # 決めたことと、その理由
+background/    # これまでの研究のまとめ
 papers/        # 読んだ論文の記録
 feedback/      # 先生のレビューと、聞くこと
 experiments/   # 実験のコードと結果
