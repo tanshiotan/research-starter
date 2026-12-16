@@ -8,6 +8,8 @@
 ```
 README.md      # このファイル
 CLAUDE.md      # Claude に渡す研究の文脈とルール
+AGENTS.md      # Codex などに CLAUDE.md を読ませる案内
+GEMINI.md      # Gemini CLI に CLAUDE.md を読ませる案内
 ROADMAP.md     # やること
 calendar.md    # 締切と予定
 decisions/     # 決めたことと、その理由
