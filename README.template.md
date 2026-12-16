@@ -15,6 +15,7 @@ papers/        # 読んだ論文の記録
 experiments/   # 実験のコードと結果
 thesis/        # 学位論文
 talks/         # 学会発表・ゼミ発表
+reading-group/ # 輪読のノート
 ```
 
 ## 運用の3原則

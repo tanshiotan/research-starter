@@ -69,6 +69,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 | Zotero 連携 | 文献情報の自動書き出し（[手順](papers/tooling-setup.md)） |
 | 論文ウォッチ | 新着論文を定期的に探す（`papers/watchlist.md`） |
 | 発表資料 | 学会やゼミ発表の構成案（`talks/`） |
+| 輪読 | 本や論文の輪読ノート（`reading-group/`） |
 
 > [!IMPORTANT]
 > 自分のリポジトリは**絶対に非公開**にしなよ！未発表の結果とか先生のコメントが入るんだからね。
