@@ -55,4 +55,9 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 | `talks/` | 発表の構成案の書式 |
 | `README.template.md` | セットアップ後に `README.md` になるファイル |
 
+## ライセンス
+
+このひな形は [MIT ライセンス](LICENSE)で公開しています。自由に使い、書き換えられます。
+対象はひな形だけで、コピーした後に自分で書いた研究の内容には及びません。
+
 このひな形の作成には Claude(Anthropic)を利用しています。
