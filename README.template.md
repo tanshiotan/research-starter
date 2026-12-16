@@ -12,6 +12,8 @@ ROADMAP.md     # やること
 calendar.md    # 締切と予定
 decisions/     # 決めたことと、その理由
 background/    # これまでの研究のまとめ
+inbox/         # 資料を投げ込む場所(GitHub には送られない)
+lab-works/     # 先輩や先生の研究のメモ
 papers/        # 読んだ論文の記録
 feedback/      # 先生のレビューと、聞くこと
 experiments/   # 実験のコードと結果
