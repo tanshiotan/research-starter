@@ -12,6 +12,7 @@ ROADMAP.md     # やること
 calendar.md    # 締切と予定
 decisions/     # 決めたことと、その理由
 papers/        # 読んだ論文の記録
+experiments/   # 実験のコードと結果
 thesis/        # 学位論文
 talks/         # 学会発表・ゼミ発表
 ```
