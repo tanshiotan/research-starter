@@ -1,0 +1,4 @@
+# 入れた資料は GitHub に送らない。このファイルと README だけを追跡する
+*
+!.gitignore
+!README.md
