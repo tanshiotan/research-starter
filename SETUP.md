@@ -94,10 +94,12 @@ gh repo view --json nameWithOwner,visibility
 3. `ROADMAP.md`、`calendar.md` を書き換える。期日は `calendar.md` だけに書く
 4. `decisions/0001-repo-structure.md` の日付を入れる
 5. `papers/README.md` のタグの表と、`papers/index.md` の見出しに、同じタグを入れる
-6. `feedback/` はそのまま残す。最近もらった指摘があるかを聞き、あれば1件記録する
-7. `LICENSE` の名前を変える(`git mv LICENSE LICENSE-research-starter`)。
+6. `background/` はそのまま残す。卒論、ポスター、スライドなど、過去の研究の資料があるかを聞く。
+   あれば渡してもらい、`background/README.md` の決まりに従って記録する。多いときは1つだけ行い、残りはあとで足せると伝える
+7. `feedback/` はそのまま残す。最近もらった指摘があるかを聞き、あれば1件記録する
+8. `LICENSE` の名前を変える(`git mv LICENSE LICENSE-research-starter`)。
    これはひな形のライセンスであり、ユーザーの研究の内容には及ばないと伝える
-8. `assets/` を消す。配布元の README で使う画像である
+9. `assets/` を消す。配布元の README で使う画像である
 
 決まっていない欄は「未定」と書く。該当するものがない行は消す。
 
@@ -191,6 +193,7 @@ gh repo view --json nameWithOwner,visibility
 できたリポジトリの URL と、設定した機能、「未定」のまま残した欄を伝える。
 次からはこのフォルダで Claude Code を開けばよいことと、次の頼み方の例を伝える。
 
+- 「このポスターを、過去の研究として記録して」
 - 「この論文を読書ログに追加して」
 - 「今月の締切と、やることを教えて」
 - 「比較手法を2つに絞ることにした。理由と一緒に decisions に残して」

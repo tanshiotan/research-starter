@@ -16,6 +16,7 @@
 
 | Claude への頼み方 | 書き込まれる場所 |
 |---|---|
+| この卒論とポスターを、過去の研究として記録して | `background/` |
 | この論文を読書ログに追加して | `papers/` |
 | 比較手法を2つに絞ることにしたので、理由と一緒に記録して | `decisions/` |
 | この条件で実験して、結果をまとめて | `experiments/` |
@@ -58,6 +59,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 | `ROADMAP.md` | やることリスト |
 | `calendar.md` | 締切と予定 |
 | `decisions/` | 決めたこととその理由 |
+| `background/` | 卒論やポスターなど、過去の研究のまとめ |
 | `papers/` | 読んだ論文のメモ |
 | `feedback/` | 先生に言われたことと、直した記録 |
 
