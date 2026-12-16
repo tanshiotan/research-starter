@@ -94,9 +94,10 @@ gh repo view --json nameWithOwner,visibility
 3. `ROADMAP.md`、`calendar.md` を書き換える。期日は `calendar.md` だけに書く
 4. `decisions/0001-repo-structure.md` の日付を入れる
 5. `papers/README.md` のタグの表と、`papers/index.md` の見出しに、同じタグを入れる
-6. `LICENSE` の名前を変える(`git mv LICENSE LICENSE-research-starter`)。
+6. `feedback/` はそのまま残す。最近もらった指摘があるかを聞き、あれば1件記録する
+7. `LICENSE` の名前を変える(`git mv LICENSE LICENSE-research-starter`)。
    これはひな形のライセンスであり、ユーザーの研究の内容には及ばないと伝える
-7. `assets/` を消す。配布元の README で使う画像である
+8. `assets/` を消す。配布元の README で使う画像である
 
 決まっていない欄は「未定」と書く。該当するものがない行は消す。
 
@@ -194,6 +195,7 @@ gh repo view --json nameWithOwner,visibility
 - 「今月の締切と、やることを教えて」
 - 「比較手法を2つに絞ることにした。理由と一緒に decisions に残して」
 - 「来週のゼミ発表の構成案を作りたい」
+- 「今日の面談で言われたことを記録して」
 - 「次の輪読は p.11〜20。ノートの骨組みを作って」
 - 「ベースラインの実験を作って、小さい条件で試して」
 - 「この実験を計算サーバーで回して、終わったら結果をまとめて」
