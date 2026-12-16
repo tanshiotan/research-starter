@@ -56,6 +56,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 | ファイル | 内容 |
 |---|---|
 | `CLAUDE.md` | 研究テーマと、Claude に守らせるルール |
+| `AGENTS.md`、`GEMINI.md` | Codex や Gemini に `CLAUDE.md` を読ませるための案内 |
 | `ROADMAP.md` | やることリスト |
 | `calendar.md` | 締切と予定 |
 | `decisions/` | 決めたこととその理由 |
@@ -86,6 +87,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 
 - パスワード、API キー、個人情報を含むデータは、非公開リポジトリにも入れないでください。
 - 学位論文や投稿論文で AI を使うときは、大学、学会、指導教員のルールに従ってください。
+- このひな形は Claude Code 向けに作っています。Codex、Gemini CLI、Antigravity CLI 用の案内ファイルもありますが、動作は確認していません。論文ウォッチは Claude の機能を使います。
 - このひな形を後から更新しても、すでにコピーしたリポジトリには反映されません。
 
 </details>

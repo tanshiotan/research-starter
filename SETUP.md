@@ -1,6 +1,7 @@
 # セットアップの手順
 
 この手順は、ユーザーからセットアップを頼まれた Claude が読んで実行する。
+Codex や Gemini など、ほかの AI が実行するときは、「Claude」を自分に読み替える。
 目標は、ユーザーの研究に合わせた**非公開**のリポジトリを作り、論文を1本記録できる状態にすることである。
 
 ## 進め方のルール
@@ -90,7 +91,9 @@ gh repo view --json nameWithOwner,visibility
 `{{...}}` を聞き取った内容に置き換える。
 
 1. `README.template.md` を書き換え、`README.md` に置き換える(`git mv -f README.template.md README.md`)
-2. `CLAUDE.md` を書き換え、`SETUP:START` から `SETUP:END` までを消す
+2. `CLAUDE.md` を書き換え、`SETUP:START` から `SETUP:END` までを消す。
+   `AGENTS.md` と `GEMINI.md` は `CLAUDE.md` を読ませるための案内なので、書き換えずに残す。
+   Claude 以外の AI を使うときは、`README.md` の「AI の利用」をその名前に直す
 3. `ROADMAP.md`、`calendar.md` を書き換える。期日は `calendar.md` だけに書く
 4. `decisions/0001-repo-structure.md` の日付を入れる
 5. `papers/README.md` のタグの表と、`papers/index.md` の見出しに、同じタグを入れる
@@ -132,7 +135,8 @@ gh repo view --json nameWithOwner,visibility
 1. トピックを1〜3個決め、`papers/watchlist.md` を書き換える
 2. ファイルの末尾にある指示を一度実行し、結果が合っているかをユーザーに見てもらう
 3. 届く曜日と時刻を聞く。スケジュールタスクを作る道具が使えれば、末尾の指示で作る。
-   使えなければ、Claude のアプリでの作り方を公式の説明で確かめて案内する
+   使えなければ、Claude のアプリでの作り方を公式の説明で確かめて案内する。
+   Claude を使っていない人には、使っている AI に定期実行の機能があるかを公式の説明で確かめ、なければこの機能を外す
 4. トピックを変えるときは、スケジュールタスクの指示も確かめるよう伝える
 
 ### D. 発表資料(選ばなければ `talks/` を消す)
@@ -192,7 +196,7 @@ gh repo view --json nameWithOwner,visibility
 ## 手順8. 使い方を伝えて終わる
 
 できたリポジトリの URL と、設定した機能、「未定」のまま残した欄を伝える。
-次からはこのフォルダで Claude Code を開けばよいことと、次の頼み方の例を伝える。
+次からはこのフォルダで Claude Code(または使っている AI)を開けばよいことと、次の頼み方の例を伝える。
 
 - 「inbox に入れた資料を整理して」
 - 「この論文を読書ログに追加して」
