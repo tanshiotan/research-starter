@@ -30,7 +30,7 @@
 ### 1. 準備
 
 - [GitHub](https://github.com/) のアカウントを作る
-- [Claude Code](https://code.claude.com/docs) をインストールしてログインする（使えるプランは公式サイトで確認してください）
+- [Claude Code](https://code.claude.com/docs) をインストールしてログインする
 - 未発表の内容や共同研究のデータを Claude に入力してよいか、指導教員に確認する
 
 `git` と `gh` が入ってなくても大丈夫。セットアップの途中で Claude が入れ方を教えてくれるからね。
@@ -51,7 +51,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 
 ## 💜 中身
 
-**基本セット（みんな使うやつ）**
+**基本セット**
 
 | ファイル | 内容 |
 |---|---|
@@ -65,7 +65,7 @@ https://github.com/tanshiotan/research-starter をテンプレートにして、
 | `papers/` | 読んだ論文のメモ |
 | `feedback/` | 先生に言われたことと、直した記録 |
 
-**オプション（欲しい人だけね。後から追加もできるよ！）**
+**オプション**
 
 | 機能 | 内容 |
 |---|---|
