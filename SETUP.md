@@ -91,6 +91,8 @@ gh repo view --json nameWithOwner,visibility
 3. `ROADMAP.md`、`calendar.md` を書き換える。期日は `calendar.md` だけに書く
 4. `decisions/0001-repo-structure.md` の日付を入れる
 5. `papers/README.md` のタグの表と、`papers/index.md` の見出しに、同じタグを入れる
+6. `LICENSE` の名前を変える(`git mv LICENSE LICENSE-research-starter`)。
+   これはひな形のライセンスであり、ユーザーの研究の内容には及ばないと伝える
 
 決まっていない欄は「未定」と書く。該当するものがない行は消す。
 
