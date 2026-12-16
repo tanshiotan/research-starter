@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" role="img" aria-labelledby="t d">
+  <title id="t">research-starter</title>
+  <desc id="d">論文、実験、決定の記録が1本の線に合流し、学位論文につながる図</desc>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .ja{font-family:"Hiragino Sans","Yu Gothic UI","Noto Sans JP","Noto Sans CJK JP",sans-serif}
+  </style>
+  <rect width="1280" height="440" rx="20" fill="#1d1826"/>
+  <text x="72" y="122" class="mono" font-size="66" font-weight="700" letter-spacing="-2" fill="#fff3fa">research-starter</text>
+  <text x="76" y="174" class="ja" font-size="25" fill="#d6c3ee">アタイが修士研究で使ってる、研究記録のひな形だよ！</text>
+
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M76 330H1150" stroke="#fff3fa"/>
+    <path d="M150 330C200 330 200 250 250 250H440C490 250 490 330 540 330" stroke="#b98af0"/>
+    <path d="M400 330C450 330 450 392 500 392H700C750 392 750 330 800 330" stroke="#ff7fc0"/>
+    <path d="M640 330C690 330 690 250 740 250H930C980 250 980 330 1030 330" stroke="#8fa8ff"/>
+  </g>
+  <g stroke="#1d1826" stroke-width="5">
+    <g fill="#fff3fa"><circle cx="76" cy="330" r="12"/><circle cx="150" cy="330" r="12"/><circle cx="400" cy="330" r="12"/><circle cx="540" cy="330" r="12"/><circle cx="640" cy="330" r="12"/><circle cx="800" cy="330" r="12"/><circle cx="1030" cy="330" r="12"/></g>
+    <g fill="#b98af0"><circle cx="270" cy="250" r="12"/><circle cx="345" cy="250" r="12"/><circle cx="420" cy="250" r="12"/></g>
+    <g fill="#ff7fc0"><circle cx="520" cy="392" r="12"/><circle cx="600" cy="392" r="12"/><circle cx="680" cy="392" r="12"/></g>
+    <g fill="#8fa8ff"><circle cx="760" cy="250" r="12"/><circle cx="910" cy="250" r="12"/></g>
+  </g>
+  <circle cx="1160" cy="330" r="24" fill="#1d1826" stroke="#fff3fa" stroke-width="5"/>
+  <circle cx="1160" cy="330" r="11" fill="#fff3fa"/>
+  <g class="mono" font-size="21" text-anchor="middle">
+    <text x="345" y="224" fill="#b98af0">papers</text>
+    <text x="600" y="368" fill="#ff7fc0">experiments</text>
+    <text x="835" y="224" fill="#8fa8ff">decisions</text>
+    <text x="1160" y="288" fill="#fff3fa">thesis</text>
+  </g>
+</svg>
