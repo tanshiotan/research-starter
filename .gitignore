@@ -29,6 +29,13 @@ Thumbs.db
 *.out
 *.synctex.gz
 
+# 実験(experiments/README.md を参照)
+data/
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
 # 手元でビルドした PDF と中間ファイル
 build/
 
