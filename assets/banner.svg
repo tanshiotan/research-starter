@@ -21,12 +21,25 @@
     <g fill="#ff7fc0"><circle cx="520" cy="392" r="12"/><circle cx="600" cy="392" r="12"/><circle cx="680" cy="392" r="12"/></g>
     <g fill="#8fa8ff"><circle cx="760" cy="250" r="12"/><circle cx="910" cy="250" r="12"/></g>
   </g>
-  <circle cx="1160" cy="330" r="24" fill="#1d1826" stroke="#fff3fa" stroke-width="5"/>
-  <circle cx="1160" cy="330" r="11" fill="#fff3fa"/>
+  <path d="M1160 364C1120 336 1122 302 1143 302C1153 302 1158 309 1160 315C1162 309 1167 302 1177 302C1198 302 1200 336 1160 364Z" fill="#ff7fc0" stroke="#1d1826" stroke-width="5" stroke-linejoin="round"/>
   <g class="mono" font-size="21" text-anchor="middle">
     <text x="345" y="224" fill="#b98af0">papers</text>
     <text x="600" y="368" fill="#ff7fc0">experiments</text>
     <text x="835" y="224" fill="#8fa8ff">decisions</text>
     <text x="1160" y="288" fill="#fff3fa">thesis</text>
   </g>
+
+  <!-- 飾り: 月、こうもり、星、ハート(オリジナルの図形) -->
+  <path d="M1150 62A58 58 0 1 0 1188 150A48 48 0 1 1 1150 62Z" fill="#ffe3f2"/>
+  <g transform="translate(985 108) rotate(-8)">
+    <path d="M0 -14L-9 -30L-17 -12C-34 -34 -62 -38 -88 -28C-76 -18 -72 -6 -74 8C-62 0 -50 2 -44 14C-34 4 -22 6 -14 18C-8 26 -4 32 0 38C4 32 8 26 14 18C22 6 34 4 44 14C50 2 62 0 74 8C72 -6 76 -18 88 -28C62 -38 34 -34 17 -12L9 -30Z" fill="#b98af0" stroke="#b98af0" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="-6" cy="0" r="3.2" fill="#1d1826"/><circle cx="6" cy="0" r="3.2" fill="#1d1826"/>
+    <path d="M-5 9Q0 14 5 9" fill="none" stroke="#1d1826" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g fill="#ff7fc0">
+    <path d="M838 62Q841 79 858 82Q841 85 838 102Q835 85 818 82Q835 79 838 62Z"/>
+    <path d="M1085 176Q1087 186 1097 188Q1087 190 1085 200Q1083 190 1073 188Q1083 186 1085 176Z"/>
+  </g>
+  <path d="M1216 190Q1218 200 1228 202Q1218 204 1216 214Q1214 204 1204 202Q1214 200 1216 190Z" fill="#8fa8ff"/>
+  <path d="M786 150C772 140 773 128 780 128C784 128 785 130 786 133C787 130 788 128 792 128C799 128 800 140 786 150Z" fill="#b98af0"/>
 </svg>
