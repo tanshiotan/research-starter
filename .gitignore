@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# エディタ・一時ファイル
+*.swp
+*~
+.vscode/
+.idea/
+.obsidian/
+
+# Claude Code の個人設定と作業用コピー
+.claude/settings.local.json
+.claude/worktrees/
+
+# パスワードや API キーを書いたファイル
+.env
+.env.*
+
+# Zotero / Better BibTeX の一時ファイル
+*.bib.bak
+*.bib.tmp
+
+# Office / LaTeX の一時ファイル
+~$*
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# 手元でビルドした PDF と中間ファイル
+build/
+
+# 修論を VS Code で書くための設定は追跡する
+!thesis/.vscode/
